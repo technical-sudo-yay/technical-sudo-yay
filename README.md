@@ -2,10 +2,6 @@
 
 # `technical-sudo-yay`
 
-### Self-Taught Programmer · Systems, Scripting & Tooling
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=620&lines=Building+Operating+Systems+in+C+%26+C%2B%2B)](https://git.io/typing-svg)
-
 [![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)](#)
 [![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](#)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
