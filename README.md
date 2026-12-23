@@ -23,14 +23,6 @@ I am a self-taught programmer focusing on operating system development and moddi
 
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,powershell,bash,lua,python,github,git,vscode,visualstudio,cmake,md&perline=6)](#)
 
-| Category | Lang/Tool | Use Cases |
-| :--- | :--- | :--- |
-| **Main** | `C`, `C++` | Utilities, softwares, operating systems |
-| **Scripting** | `Python`, `Bash`, `PowerShell`, `Lua` | automation, environment setup, scripting |
-| **Editors** | `VS Code`, `Visual Studio`, `Markdown` | Debugging, notes, other docs |
-
----
-
 ## GitHub Stats
 
 <div align="center">
